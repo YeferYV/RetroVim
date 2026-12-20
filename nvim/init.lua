@@ -568,7 +568,7 @@ if not vim.g.vscode then
   vim.lsp.enable({ 'bashls', 'clangd', 'copilot', 'dockerls', 'emmet_language_server', 'gopls', 'kmp-lsp', 'lua_ls', 'neocmake', 'omnisharp', 'phpantom_lsp', 'prismals', 'ruff', 'rust_analyzer', 'sqls', 'sqruff', 'taplo', 'terraformls', 'vtsls' })
 
   map("n", "<leader>L", "", { desc = " LSP installer" }) --- relaunch nvim to autostart the new installed lsp
-  map("n", "<leader>La", function() sendSequence('pixi g install typescript=7.0.2 -c retronvim') end,                                                               { desc = "    angular react ..." }) --- (+formatter) it can't replace neovim-lsp env with retronvim channel but it can add channel
+  map("n", "<leader>La", function() sendSequence('pixi g install --environment neovim-lsp typescript=7.0.2') fix_node_path() end,                                   { desc = "    angular react ..." }) --- (+formatter) it can't replace neovim-lsp env with retronvim channel but it can add channel
   map("n", "<leader>Lb", function() sendSequence('pixi g install --environment neovim-lsp bash-language-server=5.6.0') fix_node_path() end,                         { desc = " bash" })                    --- (no formatter press `=` to format selection)
   map("n", "<leader>Lc", function() sendSequence('pixi g install --environment neovim-lsp clang-tools=22.1.0 --expose clangd') end,                                 { desc = " c/c++" })                   --- (+formatter)
   map("n", "<leader>LC", function() sendSequence('pixi g install --environment neovim-lsp omnisharp-roslyn=1.39.12') end,                                           { desc = " c#" })                      --- (+formatter)

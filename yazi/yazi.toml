@@ -13,3 +13,12 @@ edit = [
 	{ run = """ ${EDITOR:-nvim} %s                                  """, block  = true, desc = "$EDITOR", for = "unix" },
 	{ run = """ code  %s                                            """, orphan = true, desc = "vscode" },
 ]
+
+# https://github.com/sxyazi/yazi/blob/main/yazi-config/preset/yazi-default.toml
+[[plugin.prepend_previewers]]
+mime = "application/{json,javascript,wine-extension-ini}"
+run = 'bat'
+
+[[plugin.prepend_previewers]]
+mime = "text/*"
+run = 'bat'
