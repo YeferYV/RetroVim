@@ -119,3 +119,12 @@ run = '''
 '''
 desc = " bash"
 
+[[mgr.append_keymap]]
+on   = [",", "l"]
+run  = "linemode lines_of_code"
+desc = "linemode: lines of code"
+
+[[mgr.append_keymap]]
+on   = [",", "L"]
+run  = "linemode none"
+desc = "linemode: none"
