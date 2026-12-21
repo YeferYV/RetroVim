@@ -160,20 +160,20 @@ terax-terminal preconfigured with neovim IDE + yazi builtin plugins + zsh builti
 **layer qwerty**
 
 ```
-`     1       2       3       4       5       6       7       8       9     0     -     =     ✖️
-🔄️    q       w       e       r       t       y       u       i       o     p     [     ]     ↩️
-🇪    a       s       d       f       g       h       j       k       l     🇸    '     \
-⏏️    ↩️      z       x       c       v       b       n       m       ,     .     /     ⏏️
-🇨    🪟      🇦                      🛸                      🅰️      🪟    🇨
+`     1       2       3       4       5       6       7       8       9       0       -       =       ✖️
+🔄️    q       w       e       r       t       y       u       i       o       p       [       ]       ↩️
+🇪    a       s       d       f       g       h       j       k       l       🇸      '       \
+⏏️    ↩️      z       x       c       v       b       n       m       ,       .       /       ⏏️
+🇨    🪟      🇦                      🛸                      🅰️      🪟      🇨
 ```
 
 **layer touchcursor** (press and hold space to enter the layer)
 
 ```
-_     f1      f2      f3      f4      f5      f6      f7      f8      f9    f10   f11   f12   _
-_     🖱️⏫️    ¿       🖱️🔼️    🧹      🖱️◀️    🖱️⬅️    🖱️⬇️    🖱️⬆️    🖱️➡️  ñ     _     _     _
-_     🖱️⏬️    ✖️      🖱️🔽️    🛸      🖱️▶️    ⬅️      ⬇️      ⬆️      ➡️    📁️    🔒    _
-_     ⏏️↩️    🖱️👈    🗑️      🖱️👆    🔛️      🖱️👉    ⏪️      ⏬️      ⏫️    ⏩️    _     _
+_     f1      f2      f3      f4      f5      f6      f7      f8      f9      f10     f11     f12     _
+_     @🖱️⏫️   @✖️     @🖱️🔼️   @🧹     @🖱️👈   @🖱️⬅️   @🖱️⬇️   @🖱️⬆️   @🖱️➡️   @🔒     @🖱️🔼️   @🖱️⏫️   _
+_     @🖱️⏬️   @🖱️◀️   @🖱️🔽️   @🖱️▶️   @🖱️👆   @⬅️     @⬇️     @⬆️     @➡️     @📁️     @🖱️🔽️   @🖱️⏬️
+_     @⏏️↩️   @ñ      @🗑️     @🛸     @🔛️     @🖱️👉   @⏪️     @⏬️     @⏫️     @⏩️     @¿      _
 _     _       _                       _                       _       _     _
 ```
 
